@@ -1,0 +1,63 @@
+name: napari-em-tools
+display_name: Napari EM Tools
+# use 'hidden' to remove plugin from napari hub search results
+visibility: public
+# see https://napari.org/stable/plugins/technical_references/manifest.html#fields for valid categories
+# categories: []
+contributions:
+  commands:
+    - id: napari-em-tools.get_reader
+      python_name: napari_em_tools._reader:napari_get_reader
+      title: Open data with Napari EM Tools
+    - id: napari-em-tools.write_multiple
+      python_name: napari_em_tools._writer:write_multiple
+      title: Save multi-layer data with Napari EM Tools
+    - id: napari-em-tools.write_single_image
+      python_name: napari_em_tools._writer:write_single_image
+      title: Save image data with Napari EM Tools
+    - id: napari-em-tools.make_sample_data
+      python_name: napari_em_tools._sample_data:make_sample_data
+      title: Load sample data from Napari EM Tools
+    - id: napari-em-tools.make_container_widget
+      python_name: napari_em_tools:ImageThreshold
+      title: Make threshold Container widget
+    - id: napari-em-tools.make_magic_widget
+      python_name: napari_em_tools:threshold_magic_widget
+      title: Make threshold magic widget
+    - id: napari-em-tools.make_function_widget
+      python_name: napari_em_tools:threshold_autogenerate_widget
+      title: Make threshold function widget
+    - id: napari-em-tools.make_qwidget
+      python_name: napari_em_tools:ExampleQWidget
+      title: Make example QWidget
+  readers:
+    - command: napari-em-tools.get_reader
+      accepts_directories: false
+      filename_patterns: ['*.npy']
+  writers:
+    - command: napari-em-tools.write_multiple
+      layer_types: ['image*','labels*']
+      filename_extensions: []
+    - command: napari-em-tools.write_single_image
+      layer_types: ['image']
+      filename_extensions: ['.npy']
+  sample_data:
+    - command: napari-em-tools.make_sample_data
+      display_name: Napari EM Tools
+      key: unique_id.1
+  widgets:
+    - command: napari-em-tools.make_container_widget
+      display_name: Container Threshold
+    - command: napari-em-tools.make_magic_widget
+      display_name: Magic Threshold
+    - command: napari-em-tools.make_function_widget
+      autogenerate: true
+      display_name: Autogenerate Threshold
+    - command: napari-em-tools.make_qwidget
+      display_name: Example QWidget
+  menus:
+    napari/layers/segment:
+      - command: napari-em-tools.make_container_widget
+      - command: napari-em-tools.make_magic_widget
+      - command: napari-em-tools.make_function_widget
+      - command: napari-em-tools.make_qwidget

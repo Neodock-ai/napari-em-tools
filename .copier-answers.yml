@@ -1,0 +1,18 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v2.0.1
+_src_path: https://github.com/napari/napari-plugin-template
+display_name: Napari EM Tools
+email: creator@example.com
+full_name: Devansh Kumar
+github_repository_url: https://github.com/local/napari-em-tools
+github_username_or_organization: local
+include_reader_plugin: true
+include_sample_data_plugin: true
+include_widget_plugin: true
+include_writer_plugin: true
+install_dependabot: false
+install_precommit: false
+license: MIT
+module_name: napari_em_tools
+plugin_name: napari-em-tools
+short_description: Quick EM segmentation and measurement export for 2D and 3D images
