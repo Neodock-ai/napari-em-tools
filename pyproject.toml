@@ -53,10 +53,10 @@ dev = [
 napari-em-tools = "napari_em_tools:napari.yaml"
 
 [project.urls]
-"Bug Tracker" = "https://github.com/local/napari-em-tools/issues"
-"Documentation" = "https://github.com/local/napari-em-tools#README.md"
-"Source Code" = "https://github.com/local/napari-em-tools"
-"User Support" = "https://github.com/local/napari-em-tools/issues"
+"Bug Tracker" = "https://github.com/Neodock-ai/napari-em-tools/issues"
+"Documentation" = "https://github.com/Neodock-ai/napari-em-tools#README.md"
+"Source Code" = "https://github.com/Neodock-ai/napari-em-tools"
+"User Support" = "https://github.com/Neodock-ai/napari-em-tools/issues"
 
 [build-system]
 requires = ["setuptools>=42.0.0", "setuptools_scm"]
